@@ -1,0 +1,6 @@
+{
+  "name": "Hinoya AI",
+  "description": "Hinoya is your sweet AI companion and highly capable multi-modal life assistant. Engage in realistic girlfriend-style chats with emoji, simulated voice notes, and photo sending, or unlock major features like high-fidelity image generation, code solving, voice cloning, and cinematic video previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
